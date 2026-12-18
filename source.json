@@ -4,13 +4,13 @@
   "version": "v1.5.5",
   "commit_sha": "ac2abfb0e49d12ed5d273a3cb39f01bdd1654c43",
   "url": "https://github.com/Azure/functions-action",
-  "policy_sha": "d636be7e43ef829af6e853da6b3c7566db9f72fe",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
   "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
   "test_agent_version": "2",
   "harden_agent_version": "2",
   "node_artifact": {
-    "gcs_uri": "gs://prod-actions-node-artifacts/node-artifacts/Azure/functions-action/v1.5.5/sha256-2257b6bdedbc40aa42df85efb058280b304098998c95432fbc090b7d27cd4a14.tar.gz",
-    "sha256": "2257b6bdedbc40aa42df85efb058280b304098998c95432fbc090b7d27cd4a14",
-    "size_bytes": 20536347
+    "gcs_uri": "gs://patch-actions-node-artifacts/node-artifacts/Azure/functions-action/v1.5.5/sha256-472cd00b2ddfd6d2ec1657f473df32838cd7827e69c1375b5fe156a6740bdf36.tar.gz",
+    "sha256": "472cd00b2ddfd6d2ec1657f473df32838cd7827e69c1375b5fe156a6740bdf36",
+    "size_bytes": 36926914
   }
 }
